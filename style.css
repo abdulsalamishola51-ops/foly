@@ -1,0 +1,203 @@
+body{
+
+}
+
+nav{
+    background-color: dodgerblue;
+}
+
+img{
+    border-radius: 200px;
+    object-fit: cover;
+    height: 200px;
+}
+
+.make{
+    text-align: center;
+    color: white;
+
+}
+
+.mm{
+    font-size: 20px;
+}
+
+.like{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.like a {
+    color: white;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+
+.sla{
+    background-color: red;
+    height: 30px;
+    width: 30px;
+}
+
+.salam{
+    width: 30px;
+    height: 30px;
+    background-color: lightgreen;
+}
+
+.sala{
+    width: 30px;
+    height: 30px;
+    background-color: blue;
+}
+
+.nas{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: white;
+    padding: 20px;
+}
+
+.nn{
+    text-decoration: none;
+    color: #263653;
+    font-size: 20px;
+}
+
+.pro{
+    padding: 40px;
+    text-align: center;
+}
+.projects {
+    padding: 60px 5%;
+    background-color: #f5f6fa;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #263653;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.project-image {
+    background: linear-gradient(135deg, blue, purple);
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h3 {
+    color: #263653;
+}
+
+.project-content p {
+    color: gray;
+    line-height: 1.6;
+}
+
+.project-content span {
+    display: inline-block;
+    background-color: #e8efff;
+    color: blue;
+    padding: 7px 12px;
+    margin: 5px 3px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.project-content a {
+    display: block;
+    margin-top: 20px;
+    color: blue;
+    text-decoration: none;
+}
+
+.skills {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f5f6fa;
+}
+
+.skills h2 {
+    font-size: 30px;
+    color: #263653;
+    margin-bottom: 50px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skills-container span {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    color: #263653;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+
+.about {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #f5f6fa;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #263653;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 900px;
+    margin: auto;
+    color: gray;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+footer {
+    background-color: #172b59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+
+@media (max-width: 768px) {
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
